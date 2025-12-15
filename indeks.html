@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tantangan Pak Huma</title>
+    
+    <style>
+
+        #plane {
+            width: 200px;
+            height: 200px;
+            position: absolute;
+        }
+
+
+        #bullet {
+            width: 10px;
+            height: 10px;
+            background-color: black;
+            position: absolute;
+        }
+    </style>
+
+</head>
+
+<body>
+    <img id="plane" src="pesawat tempur.jpg">
+
+    <div id= 'bullet'></div>
+
+    <script>
+        const plane = document.getElementById("plane");
+
+        document.addEventListener("mousemove", function (event)  {
+            plane.style.left = event.pageX - 100  + 'px';
+            plane.style.top = event.pageY - 100 + 'px';
+
+        });
+        </script>
+</body>
+</html>
